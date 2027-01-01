@@ -8,24 +8,6 @@ Saint-Martin, Wallis-et-Futuna, Polynésie française, Nouvelle-Calédonie, Terr
 antarctiques françaises, Clipperton. Chaque territoire est livré avec ses communes, ses îles nommées et
 une version allégée là où la précision le permet.
 
-Aucune géométrie n'est dessinée à la main : tout vient de l'IGN, de la DTSI-SGT de Nouvelle-Calédonie,
-du gouvernement de la Polynésie française et d'Etalab. Pour chaque territoire, c'est la source la plus
-précise qui existe qui a été retenue.
-
-## Ce que contient le dépôt
-
-| Dossier | Fichier | Objets | Taille |
-|---|---|---:|---:|
-| `iles/` | un fichier par île, rangé par archipel | 564 | 101 Mo |
-| `territoires/` | `outre-mer_territoires.geojson` | 13 | 71 Mo |
-| `territoires/` | `outre-mer_territoires-5m.geojson` | 13 | 16 Mo |
-| `territoires/` | `outre-mer_provinces-nc.geojson` | 3 | 30 Mo |
-| `territoires/` | `outre-mer_taaf-districts.geojson` | 5 | 2,3 Mo |
-| `communes/` | `outre-mer_communes.geojson` | 223 | 82 Mo |
-| `communes/` | `outre-mer_communes-5m.geojson` | 223 | 21 Mo |
-| `territoires/` | `index.csv` | 13 | 4 Ko |
-| `iles/` | `index.csv` | 564 | 60 Ko |
-
 ## Les îles, une par une
 
 `iles/` contient un GeoJSON par île, nommé d'après son nom : `iles/guadeloupe/marie-galante.geojson`,

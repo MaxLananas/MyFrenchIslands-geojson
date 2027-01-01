@@ -1,0 +1,565 @@
+fichier;nom;type;geometrie;archipel;commune;territoire;code_insee;area_km2;perimetre_km;nb_polygones;osm_id;source;licence
+clipperton/ile-de-clipperton.geojson;Île de Clipperton;île;contour;Clipperton;;Clipperton;989;8.853;11.32;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+guadeloupe/baleine-de-bas.geojson;Baleine de Bas;islet;point;Guadeloupe;;Guadeloupe;971;;;0;n3178316362;OpenStreetMap;ODbL 1.0
+guadeloupe/baleine-du-sud.geojson;Baleine du sud;islet;point;Guadeloupe;;Guadeloupe;971;;;0;n9643791396;OpenStreetMap;ODbL 1.0
+guadeloupe/basse-terre.geojson;Basse-Terre;île;contour;Guadeloupe;Petit-Bourg;Guadeloupe;971;846.83;214.821;1;n3178316363;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/grand-ilet.geojson;Grand Îlet;île;contour;Guadeloupe;Terre-de-Haut;Guadeloupe;971;0.802;5.34;1;w42103173;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/grande-terre.geojson;Grande-Terre;île;contour;Guadeloupe;Morne-à-l'Eau;Guadeloupe;971;592.025;219.764;1;n3178316364;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-du-vieux-fort.geojson;Ilet du vieux Fort;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w383297704;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-a-rat.geojson;Ilet à Rat;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1005641041;OpenStreetMap;ODbL 1.0
+guadeloupe/la-coche.geojson;La Coche;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w42091788;OpenStreetMap;ODbL 1.0
+guadeloupe/la-desirade.geojson;La Désirade;île;contour;Guadeloupe;La Désirade;Guadeloupe;971;19.53;41.859;1;n1548584490;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/la-redonde.geojson;La Redonde;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w32958140;OpenStreetMap;ODbL 1.0
+guadeloupe/la-roche.geojson;La Roche;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w41082061;OpenStreetMap;ODbL 1.0
+guadeloupe/le-pate.geojson;Le Pâté;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w42092236;OpenStreetMap;ODbL 1.0
+guadeloupe/le-rocher-de-l-eperon.geojson;Le Rocher de l'Éperon;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w475299419;OpenStreetMap;ODbL 1.0
+guadeloupe/les-augustins.geojson;Les Augustins;archipelago;point;Guadeloupe;;Guadeloupe;971;;;0;r7111990;OpenStreetMap;ODbL 1.0
+guadeloupe/les-saintes.geojson;Les Saintes;archipelago;point;Guadeloupe;;Guadeloupe;971;;;0;r4174184;OpenStreetMap;ODbL 1.0
+guadeloupe/marie-galante.geojson;Marie-Galante;île;contour;Guadeloupe;Grand-Bourg;Guadeloupe;971;158.984;63.243;1;r1588296;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/mouton-de-bas.geojson;Mouton de Bas;islet;point;Guadeloupe;;Guadeloupe;971;;;0;n3178414267;OpenStreetMap;ODbL 1.0
+guadeloupe/mouton-de-haut.geojson;Mouton de Haut;islet;point;Guadeloupe;;Guadeloupe;971;;;0;n3178414268;OpenStreetMap;ODbL 1.0
+guadeloupe/petite-terre.geojson;Petite-Terre;archipelago;point;Guadeloupe;;Guadeloupe;971;;;0;r448615;OpenStreetMap;ODbL 1.0
+guadeloupe/pointe-a-l-ilet.geojson;Pointe à l'Îlet;islet;point;Guadeloupe;;Guadeloupe;971;;;0;r9554336;OpenStreetMap;ODbL 1.0
+guadeloupe/roches-percees.geojson;Roches Percées;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w42101790;OpenStreetMap;ODbL 1.0
+guadeloupe/terre-de-bas.geojson;Terre-de-Bas;île;contour;Guadeloupe;Terre-de-Bas;Guadeloupe;971;6.771;15.374;1;r14325138;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/terre-de-bas-2.geojson;Terre-de-Bas;île;contour;Guadeloupe;La Désirade;Guadeloupe;971;1.222;6.393;1;r4180065;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/terre-de-haut.geojson;Terre-de-Haut;île;contour;Guadeloupe;La Désirade;Guadeloupe;971;0.305;3.543;1;r4180076;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/terre-de-haut-2.geojson;Terre-de-Haut;island;point;Guadeloupe;;Guadeloupe;971;;;0;r555540;OpenStreetMap;ODbL 1.0
+guadeloupe/tete-a-l-anglais.geojson;Tête à l’Anglais;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w70483763;OpenStreetMap;ODbL 1.0
+guadeloupe/les-quilles.geojson;les Quilles;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1284890018;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-blanc.geojson;Îlet Blanc;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w51193317;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-boissard.geojson;Îlet Boissard;islet;point;Guadeloupe;;Guadeloupe;971;;;0;r7241818;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-chasse.geojson;Îlet Chasse;île;contour;Guadeloupe;Pointe-à-Pitre;Guadeloupe;971;0.009;0.44;1;w27951027;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-cochon.geojson;Îlet Cochon;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w22878270;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-duberran.geojson;Îlet Duberran;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w41267708;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-feuille.geojson;Îlet Feuille;île;contour;Guadeloupe;Pointe-à-Pitre;Guadeloupe;971;0.015;0.552;1;w41206138;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-fortune.geojson;Îlet Fortune;île;contour;Guadeloupe;Goyave;Guadeloupe;971;0.007;0.369;1;w1109126465;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-la-biche.geojson;Îlet La Biche;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w51193431;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-maurice.geojson;Îlet Maurice;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1066583322;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-saint-hilaire.geojson;Îlet Saint Hilaire;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1457136004;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-tome.geojson;Îlet Tome;islet;point;Guadeloupe;;Guadeloupe;971;;;0;n9739859160;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-aux-oiseaux.geojson;Îlet aux oiseaux;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w993476814;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-du-gosier.geojson;Îlet du Gosier;île;contour;Guadeloupe;Le Gosier;Guadeloupe;971;0.028;0.809;1;w41145378;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-a-cabrit.geojson;Îlet à Cabrit;île;contour;Guadeloupe;Terre-de-Haut;Guadeloupe;971;0.383;3.611;1;w42101793;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-a-cabrit-2.geojson;Îlet à Cabrit;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1269169565;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-a-caret.geojson;Îlet à Caret;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w88015495;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-a-christophe.geojson;Îlet à Christophe;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w34495669;OpenStreetMap;ODbL 1.0
+guadeloupe/ilet-a-fajou.geojson;Îlet à Fajou;île;contour;Guadeloupe;Morne-à-l'Eau;Guadeloupe;971;1.119;6.437;1;w32875760;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-a-kahouanne.geojson;Îlet à Kahouanne;île;contour;Guadeloupe;Deshaies;Guadeloupe;971;0.168;2.394;1;r9554334;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-a-macou.geojson;Îlet à Macou;île;contour;Guadeloupe;Morne-à-l'Eau;Guadeloupe;971;0.071;1.905;1;w41267703;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilet-a-negre.geojson;Îlet à Nègre;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w1271295634;OpenStreetMap;ODbL 1.0
+guadeloupe/ilets-pigeon.geojson;Îlets Pigeon;île;contour;Guadeloupe;Bouillante;Guadeloupe;971;0.069;1.348;1;r7112175;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guadeloupe/ilets-du-carenage.geojson;Îlets du Carénage;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w51193320;OpenStreetMap;ODbL 1.0
+guadeloupe/ilot-ouest-carenages.geojson;Îlot Ouest Carénages;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w342235359;OpenStreetMap;ODbL 1.0
+guadeloupe/ilot-ouest-carenages-2.geojson;Îlot Ouest Carénages;islet;point;Guadeloupe;;Guadeloupe;971;;;0;w342235360;OpenStreetMap;ODbL 1.0
+guyane/gaan-tabiki.geojson;Gaan Tabiki;island;point;Guyane;;Guyane;973;;;0;r11324578;OpenStreetMap;ODbL 1.0
+guyane/simaye.geojson;Simayé;islet;point;Guyane;;Guyane;973;;;0;w151411408;OpenStreetMap;ODbL 1.0
+guyane/w-lapolaytawe.geojson;Wɨlapolaytawe;islet;point;Guyane;;Guyane;973;;;0;w633432351;OpenStreetMap;ODbL 1.0
+guyane/ile-aipoto.geojson;Île Aïpoto;île;contour;Guyane;Régina;Guyane;973;4.253;17.149;1;w436177647;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guyane/ile-mantouni.geojson;Île Mantouni;île;contour;Guyane;Régina;Guyane;973;2.555;7.773;1;w436177677;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guyane/ilet-lezard.geojson;Îlet Lézard;île;contour;Guyane;Camopi;Guyane;973;83118.957;1920.621;1;n4048975647;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+guyane/ilets-memora.geojson;Îlets Mémora;islet;point;Guyane;;Guyane;973;;;0;w278376762;OpenStreetMap;ODbL 1.0
+la-reunion/la-reunion.geojson;La Réunion;île;contour;La Réunion;Le Port;La Réunion;974;2503.651;258.617;1;w1390431583;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+la-reunion/petite-ile.geojson;Petite Île;île;contour;La Réunion;Petite-Île;La Réunion;974;0.019;0.848;1;r11643674;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/gros-ilet.geojson;Gros Îlet;île;contour;Martinique;Les Trois-Îlets;Martinique;972;0.164;1.724;1;w42711847;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-chancel.geojson;Ilet Chancel;île;contour;Martinique;Le Robert;Martinique;972;0.72;6.23;1;w42626852;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/les-trois-ilets.geojson;Les Trois Îlets;archipelago;point;Martinique;;Martinique;972;;;0;n4757964307;OpenStreetMap;ODbL 1.0
+martinique/martinique.geojson;Martinique;île;contour;Martinique;Le Lamentin;Martinique;972;1083.569;498.324;1;r7112170;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/petit-ilet.geojson;Petit Îlet;île;contour;Martinique;Rivière-Salée;Martinique;972;0.013;0.434;1;w42829815;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/petit-ilet-duprey.geojson;Petit Îlet Duprey;île;contour;Martinique;Sainte-Anne;Martinique;972;0.002;0.182;1;r11657316;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/rocher-du-diamant.geojson;Rocher du Diamant;île;contour;Martinique;Le Diamant;Martinique;972;0.066;1.133;1;w42727196;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/table-au-diable.geojson;Table au Diable;île;contour;Martinique;La Trinité;Martinique;972;0.004;0.276;1;w42559098;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/table-du-diable.geojson;Table du Diable;île;contour;Martinique;Sainte-Anne;Martinique;972;0.003;0.234;1;w42811484;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-baude.geojson;Îlet Baude;île;contour;Martinique;Sainte-Anne;Martinique;972;0.012;0.414;1;w217956995;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-boisseau.geojson;Îlet Boisseau;île;contour;Martinique;Le Robert;Martinique;972;0.006;0.312;1;w42626867;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-burgaux.geojson;Îlet Burgaux;islet;point;Martinique;;Martinique;972;;;0;w42811486;OpenStreetMap;ODbL 1.0
+martinique/ilet-cabrits.geojson;Îlet Cabrits;île;contour;Martinique;Sainte-Anne;Martinique;972;0.07;1.095;1;w42811483;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-charles.geojson;Îlet Charles;île;contour;Martinique;Les Trois-Îlets;Martinique;972;0.002;0.203;1;w22803642;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-duquesnay.geojson;Îlet Duquesnay;île;contour;Martinique;Sainte-Anne;Martinique;972;0.009;0.346;1;w42738506;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-fregate.geojson;Îlet Frégate;île;contour;Martinique;Le François;Martinique;972;0.038;0.775;1;w42652947;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-hardy.geojson;Îlet Hardy;île;contour;Martinique;Sainte-Anne;Martinique;972;0.027;0.952;1;w42811487;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-lapin.geojson;Îlet Lapin;île;contour;Martinique;La Trinité;Martinique;972;0.013;0.513;1;w42559097;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-lapins.geojson;Îlet Lapins;île;contour;Martinique;Le François;Martinique;972;0.004;0.234;1;w42652944;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-lavigne.geojson;Îlet Lavigne;île;contour;Martinique;Le François;Martinique;972;0.147;1.907;1;w42652943;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-long.geojson;Îlet Long;île;contour;Martinique;Le François;Martinique;972;0.251;4.034;1;n5457708504;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-loup-garou.geojson;Îlet Loup-Garou;île;contour;Martinique;Le Robert;Martinique;972;0.02;0.6;1;w70237300;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-madame.geojson;Îlet Madame;île;contour;Martinique;Le Robert;Martinique;972;0.031;0.712;1;w42629490;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-metrente.geojson;Îlet Métrente;île;contour;Martinique;Le François;Martinique;972;0.1;1.872;1;w42652946;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-oscar.geojson;Îlet Oscar;île;contour;Martinique;Le François;Martinique;972;0.061;1.052;1;w42652945;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-pele.geojson;Îlet Pelé;île;contour;Martinique;Le François;Martinique;972;0.003;0.323;1;w42652951;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-perce.geojson;Îlet Percé;île;contour;Martinique;Sainte-Anne;Martinique;972;0.005;0.253;1;w42807376;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-petit-piton.geojson;Îlet Petit Piton;île;contour;Martinique;Le Robert;Martinique;972;0.007;0.397;1;w42626864;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-petite-grenade.geojson;Îlet Petite Grenade;île;contour;Martinique;Le Vauclin;Martinique;972;0.11;1.452;1;w42663882;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-petite-martinique.geojson;Îlet Petite Martinique;île;contour;Martinique;Le Robert;Martinique;972;0.052;0.973;1;w42626841;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-rat.geojson;Îlet Rat;île;contour;Martinique;Sainte-Anne;Martinique;972;0.009;0.402;1;w42807372;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-saint-aubin.geojson;Îlet Saint-Aubin;île;contour;Martinique;La Trinité;Martinique;972;0.046;0.98;1;w42510235;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-sainte-marie.geojson;Îlet Sainte-Marie;île;contour;Martinique;La Trinité;Martinique;972;0.043;1.301;1;w42495221;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-sixtain.geojson;Îlet Sixtain;île;contour;Martinique;Les Trois-Îlets;Martinique;972;0.001;0.139;1;w22803659;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-tartane.geojson;Îlet Tartane;île;contour;Martinique;La Trinité;Martinique;972;0.006;0.337;1;w22803635;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-thierry.geojson;Îlet Thierry;île;contour;Martinique;Le François;Martinique;972;0.113;1.915;1;w42652950;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-thebloux.geojson;Îlet Thébloux;île;contour;Martinique;Les Trois-Îlets;Martinique;972;0.003;0.217;1;w22803667;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-aux-rats.geojson;Îlet aux Rats;île;contour;Martinique;Le Robert;Martinique;972;0.004;0.251;1;w42626850;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-du-galion.geojson;Îlet du Galion;île;contour;Martinique;La Trinité;Martinique;972;0.018;0.541;1;w42521763;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-du-tresor.geojson;Îlet du Trésor;île;contour;Martinique;La Trinité;Martinique;972;0.027;0.984;1;w42560729;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-la-grotte.geojson;Îlet la Grotte;île;contour;Martinique;Le Robert;Martinique;972;0.06;1.221;1;w42626862;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-la-perle.geojson;Îlet la Perle;île;contour;Martinique;Le Prêcheur;Martinique;972;0.003;0.21;1;w408478757;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-a-aigrettes.geojson;Îlet à Aigrettes;île;contour;Martinique;Sainte-Anne;Martinique;972;0.002;0.193;1;w42811488;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-a-chevalier.geojson;Îlet à Chevalier;île;contour;Martinique;Sainte-Anne;Martinique;972;0.18;2.147;1;w42807373;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-a-eau.geojson;Îlet à Eau;île;contour;Martinique;Le Robert;Martinique;972;0.029;1.018;1;w42626847;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-a-ramiers.geojson;Îlet à Ramiers;île;contour;Martinique;Les Anses-d'Arlet;Martinique;972;0.031;0.684;1;w42724934;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilet-a-toisroux.geojson;Îlet à Toisroux;île;contour;Martinique;Sainte-Anne;Martinique;972;0.021;0.646;1;w42811485;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilets-aux-chiens.geojson;Îlets aux Chiens;île;contour;Martinique;Sainte-Anne;Martinique;972;0.002;0.164;1;w42807371;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilets-aux-chiens-2.geojson;Îlets aux Chiens;île;contour;Martinique;Sainte-Anne;Martinique;972;0.001;0.143;1;w42807370;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilets-aux-chiens-3.geojson;Îlets aux Chiens;île;contour;Martinique;Sainte-Anne;Martinique;972;0.001;0.102;1;w42807369;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilets-aux-chiens-4.geojson;Îlets aux Chiens;île;contour;Martinique;Sainte-Anne;Martinique;972;0.002;0.19;1;w42807368;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+martinique/ilets-aux-chiens-5.geojson;Îlets aux Chiens;île;contour;Martinique;Sainte-Anne;Martinique;972;0.0;0.102;1;w42807367;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/chissioua-chongochamaji.geojson;Chissioua Chongochamaji;islet;point;Mayotte;;Mayotte;976;;;0;w488572444;OpenStreetMap;ODbL 1.0
+mayotte/gombo-la-monte.geojson;Gombo La Monte;île;contour;Mayotte;Dzaoudzi;Mayotte;976;0.015;0.492;1;w488572502;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/grande-terre.geojson;Grande-Terre;île;contour;Mayotte;Dembeni;Mayotte;976;351.603;239.622;1;r7174448;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-de-handrema-chissioua-handrema.geojson;Ilot de Handréma (Chissioua Handréma);île;contour;Mayotte;Bandraboua;Mayotte;976;0.13;2.117;1;w488572446;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-de-karoni.geojson;Ilot de Karoni;île;contour;Mayotte;Bandrele;Mayotte;976;0.148;1.846;1;w488572440;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-de-sada.geojson;Ilot de Sada;île;contour;Mayotte;Sada;Mayotte;976;0.01;0.487;1;w488572443;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/le-1er-frere.geojson;Le 1er Frère;islet;point;Mayotte;;Mayotte;976;;;0;w839593925;OpenStreetMap;ODbL 1.0
+mayotte/le-2eme-frere.geojson;Le 2ème Frère;islet;point;Mayotte;;Mayotte;976;;;0;w839593928;OpenStreetMap;ODbL 1.0
+mayotte/le-3eme-frere.geojson;Le 3ème Frère;islet;point;Mayotte;;Mayotte;976;;;0;w839593930;OpenStreetMap;ODbL 1.0
+mayotte/le-4eme-frere.geojson;Le 4ème Frère;islet;point;Mayotte;;Mayotte;976;;;0;w839593933;OpenStreetMap;ODbL 1.0
+mayotte/le-bois-chissioua-kakazou.geojson;Le Bois (Chissioua Kakazou);islet;point;Mayotte;;Mayotte;976;;;0;w488572493;OpenStreetMap;ODbL 1.0
+mayotte/le-rocher-chisioua-vatou.geojson;Le Rocher (Chisioua Vatou);islet;point;Mayotte;;Mayotte;976;;;0;w488572494;OpenStreetMap;ODbL 1.0
+mayotte/malandzamia-ya-jou.geojson;Malandzamia-ya-jou;île;contour;Mayotte;Mtsamboro;Mayotte;976;0.033;0.942;1;r9483274;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/malandzamia-ya-tsini.geojson;Malandzamia-ya-tsini;île;contour;Mayotte;Mtsamboro;Mayotte;976;0.068;1.716;1;r9483294;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/pamandzi-keli.geojson;Pamandzi Kéli;île;contour;Mayotte;Dzaoudzi;Mayotte;976;0.074;1.104;1;w488572504;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/petit-ilot-chissioua-m-titi.geojson;Petit îlot (Chissioua M'Titi);île;contour;Mayotte;Bandraboua;Mayotte;976;0.001;0.129;1;w488572448;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/petite-terre.geojson;Petite-Terre;île;contour;Mayotte;Pamandzi;Mayotte;976;10.681;24.886;1;r4099106;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ile-verte.geojson;Île Verte;islet;point;Mayotte;;Mayotte;976;;;0;w488572451;OpenStreetMap;ODbL 1.0
+mayotte/iles-choazil.geojson;Îles Choazil;archipelago;point;Mayotte;;Mayotte;976;;;0;r9483273;OpenStreetMap;ODbL 1.0
+mayotte/ilot-kolo-issa-chissioua-kolo-issa.geojson;Îlot Kolo Issa (Chissioua Kolo Issa);islet;point;Mayotte;;Mayotte;976;;;0;w488572490;OpenStreetMap;ODbL 1.0
+mayotte/ilot-m-bouini-chissioua-m-bouini.geojson;Îlot M'Bouini - Chissioua M'Bouini;île;contour;Mayotte;Kani-Kéli;Mayotte;976;0.048;1.106;1;w488572430;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-m-tsongoma-chissioua-m-tsongoma.geojson;Îlot M'Tsongoma (Chissioua M'Tsongoma);île;contour;Mayotte;Bandraboua;Mayotte;976;0.012;0.511;1;w488572445;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-monye-amiri-chisioua-monye-amiri.geojson;Îlot Monyé Amiri (Chisioua Monyé Amiri);islet;point;Mayotte;;Mayotte;976;;;0;w488572495;OpenStreetMap;ODbL 1.0
+mayotte/ilot-pengoua-chissioua-pengoua.geojson;Îlot Pengoua (Chissioua Pengoua);islet;point;Mayotte;;Mayotte;976;;;0;w488572488;OpenStreetMap;ODbL 1.0
+mayotte/ilot-pengoua-chissioua-pengoua-2.geojson;Îlot Pengoua (Chissioua Pengoua);islet;point;Mayotte;;Mayotte;976;;;0;w488572491;OpenStreetMap;ODbL 1.0
+mayotte/ilot-sable-blanc.geojson;Îlot Sable blanc;islet;point;Mayotte;;Mayotte;976;;;0;w1233831830;OpenStreetMap;ODbL 1.0
+mayotte/ilot-sable-blanc-chissioua-m-tsanga-tsohole.geojson;Îlot Sable blanc / Chissioua M'Tsanga Tsoholé;islet;point;Mayotte;;Mayotte;976;;;0;w488572426;OpenStreetMap;ODbL 1.0
+mayotte/ilot-sable-blanc-nord.geojson;Îlot Sable blanc Nord;islet;point;Mayotte;;Mayotte;976;;;0;w839626253;OpenStreetMap;ODbL 1.0
+mayotte/ilot-aux-chevres-chissioua-m-bouzi.geojson;Îlot aux chèvres / Chissioua M'Bouzi;île;contour;Mayotte;Mamoudzou;Mayotte;976;0.821;4.888;1;w488572487;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-aux-souris-chissioua-pouhou.geojson;Îlot aux souris (Chissioua Pouhou);islet;point;Mayotte;;Mayotte;976;;;0;w488572489;OpenStreetMap;ODbL 1.0
+mayotte/ilot-de-bambo-chissioua-bambo.geojson;Îlot de Bambo (Chissioua Bambo);île;contour;Mayotte;Bandrele;Mayotte;976;0.067;1.403;1;w488572485;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-de-bandrele-chissioua-bandrele.geojson;Îlot de Bandrélé (Chissioua Bandrélé);île;contour;Mayotte;Bandrele;Mayotte;976;0.232;2.334;1;w488572486;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-de-m-tsamboro-chissioua-m-tsamboro.geojson;Îlot de M'Tsamboro - Chissioua M'Tsamboro;île;contour;Mayotte;Mtsamboro;Mayotte;976;2.391;8.08;1;w488572432;IGN — ADMIN EXPRESS COG 2026;Licence Ouverte 2.0 (Etalab)
+mayotte/ilot-des-aviateurs.geojson;Îlot des Aviateurs;islet;point;Mayotte;;Mayotte;976;;;0;w634151782;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/aavra.geojson;Aavra;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.037;1.181;1;w22571856;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/bagaat.geojson;Bagaat;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;0.671;4.025;1;w238932986;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/bayu.geojson;Bayu;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w1575873266;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/caava.geojson;Caava;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.07;1.317;1;w22571731;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/dau-ac.geojson;Dau Ac;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;1.327;7.557;1;w22571419;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/fayawa.geojson;Fayawa;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;0.652;4.186;1;r3222341;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/gece.geojson;Gece;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;0.342;3.039;1;w22574662;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-champignon.geojson;Ile Champignon;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.002;0.172;1;w725270924;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-champignon-2.geojson;Ile Champignon;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.004;0.273;1;w725270925;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-corbeille-cotogi.geojson;Ile Corbeille (Cotogi);île;contour;Nouvelle-Calédonie;Moindou;Nouvelle-Calédonie;988;0.08;1.651;1;w224776890;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-gaua.geojson;Ile Gaua;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.066;1.279;1;w22573538;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-konubutr.geojson;Ile Kônubutr;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.296;2.593;1;w22573725;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-n-digoro.geojson;Ile N'Digoro;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571274;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-ronde.geojson;Ile Ronde;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.047;1.063;1;w22571247;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-teremba.geojson;Ile Teremba;île;contour;Nouvelle-Calédonie;La Foa;Nouvelle-Calédonie;988;0.028;0.782;1;w725270923;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/iles-les-trois-freres.geojson;Iles les Trois Frères;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.0;0.069;1;w251531267;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/iles-les-trois-freres-2.geojson;Iles les Trois Frères;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.017;0.606;1;w454656072;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/iles-les-trois-freres-3.geojson;Iles les Trois Frères;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.002;0.181;1;w251531273;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-charron.geojson;Ilot Charron;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.068;1.316;1;r19628558;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-double-nyimung.geojson;Ilot Double (Nyimung);île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.086;1.93;1;w22571164;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-pouh.geojson;Ilot Pouh;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.025;0.621;1;w22571695;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-tangadiou.geojson;Ilot Tangadiou;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.06;1.089;1;w122399983;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-tindu.geojson;Ilot Tindu;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.016;0.492;1;w22574172;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-benko.geojson;Ilôt Benko;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w215199417;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-koe.geojson;Ilôt Koé;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.094;1.956;1;w22572578;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-nu-nemo.geojson;Ilôt Nu Nemo;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w85464592;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-nu-nie.geojson;Ilôt Nu Nié;île;contour;Nouvelle-Calédonie;Yaté;Nouvelle-Calédonie;988;0.023;0.591;1;w85464543;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-nuu-bwe.geojson;Ilôt Nuu bwé;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w289766284;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ixe.geojson;Ixé;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.006;0.441;1;w22574178;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/kahvo.geojson;Kahvo;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.012;0.607;1;w22574190;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/kaiok.geojson;Kaiok;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w211097645;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/kwa-dru.geojson;Kwa Dru;île;contour;Nouvelle-Calédonie;Yaté;Nouvelle-Calédonie;988;0.037;0.865;1;w281667428;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/kwetoki.geojson;Kwétoki;île;contour;Nouvelle-Calédonie;Poindimié;Nouvelle-Calédonie;988;0.059;1.269;1;w130807481;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/kutomo.geojson;Kûtomo;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;12.737;34.023;1;w677471520;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/la-poule-couveuse-pura.geojson;La Poule Couveuse (Pura);île;contour;Nouvelle-Calédonie;Hienghène;Nouvelle-Calédonie;988;0.014;0.589;1;r10484549;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/le-plateau.geojson;Le Plateau;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.001;0.158;1;w22573878;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/le-sphinx.geojson;Le Sphinx;île;contour;Nouvelle-Calédonie;Hienghène;Nouvelle-Calédonie;988;0.175;2.036;1;w22573079;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/lifou.geojson;Lifou;île;contour;Nouvelle-Calédonie;Lifou;Nouvelle-Calédonie;988;1135.668;277.939;1;r3222342;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/mara.geojson;Mara;île;contour;Nouvelle-Calédonie;Moindou;Nouvelle-Calédonie;988;0.655;7.067;1;n6801401580;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/mare.geojson;Maré;île;contour;Nouvelle-Calédonie;Maré;Nouvelle-Calédonie;988;652.695;193.675;1;r3222343;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/mouly.geojson;Mouly;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r3222344;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/nouvelle-caledonie.geojson;Nouvelle-Calédonie;île;contour;Nouvelle-Calédonie;Houailou;Nouvelle-Calédonie;988;15977.039;3513.798;1;n1367931778;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/nouville.geojson;Nouville;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;4.535;18.532;1;w41930292;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ouvea.geojson;Ouvéa;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;128.144;174.429;1;r9888134;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/pawere.geojson;Pawéré;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w308285288;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/petit-charron.geojson;Petit Charron;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.003;0.349;1;w22571707;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/pleiades-du-nord.geojson;Pléiades du Nord;archipelago;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r1074760;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/pleiades-du-sud.geojson;Pléiades du Sud;archipelago;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r1074761;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/rocher-a-la-voile.geojson;Rocher à la Voile;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w1109147549;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/recif-wadralu.geojson;Récif Wadralu;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w238933009;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/t-ndu.geojson;T'Ndu;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w208834603;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/tiga.geojson;Tiga;île;contour;Nouvelle-Calédonie;Lifou;Nouvelle-Calédonie;988;11.055;15.937;1;r3222346;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/triena-male.geojson;Triéna Malé;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571544;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/truulan.geojson;Truulan;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.244;2.661;1;w22571588;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/treama.geojson;Tréama;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;0.071;2.171;1;w22571834;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-camille.geojson;ilot camille;île;contour;Nouvelle-Calédonie;Touho;Nouvelle-Calédonie;988;0.112;1.257;1;n14167910699;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-mbe-kouen.geojson;ilôt Mbé Kouen;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573041;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-ange.geojson;Île Ange;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.047;0.947;1;w220797358;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-art.geojson;Île Art;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;50.996;57.615;1;r10153434;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-baaba.geojson;Île Baaba;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;21.086;82.02;1;r10810562;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-balabio.geojson;Île Balabio;île;contour;Nouvelle-Calédonie;Ouégoa;Nouvelle-Calédonie;988;28.843;72.626;1;w22572375;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-boh.geojson;Île Boh;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22570417;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-caanawa.geojson;Île Caanawa;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.109;1.934;1;r19628548;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-casy.geojson;Île Casy;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.369;2.891;1;r3225531;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-crabe.geojson;Île Crabe;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573457;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-derim.geojson;Île Derim;île;contour;Nouvelle-Calédonie;Dumbéa;Nouvelle-Calédonie;988;0.011;0.521;1;n2270958055;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-ducos.geojson;Île Ducos;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;12.167;27.858;1;w22570793;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-dudune.geojson;Île Dudune;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22574568;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-duure.geojson;Île Duure;île;contour;Nouvelle-Calédonie;Dumbéa;Nouvelle-Calédonie;988;0.036;0.926;1;w22570090;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-freycinet.geojson;Île Freycinet;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.071;1.051;1;w22574146;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-goldfield.geojson;Île Goldfield;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w1222120423;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-grand-fourmi.geojson;Île Grand Fourmi;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.048;1.263;1;w22573722;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-grimault.geojson;Île Grimault;île;contour;Nouvelle-Calédonie;Poya;Nouvelle-Calédonie;988;4.185;8.833;1;w22574332;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-hareng-saur-neduaba.geojson;Île Hareng Saur (Neduaba);île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.001;0.117;1;w179324060;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-huo.geojson;Île Huo;île;contour;Nouvelle-Calédonie;Maré;Nouvelle-Calédonie;988;0.894;4.65;1;w22573629;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-isie.geojson;Île Isie;île;contour;Nouvelle-Calédonie;La Foa;Nouvelle-Calédonie;988;0.374;3.838;1;w22570139;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-konga.geojson;Île Konga;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.132;1.483;1;w217194017;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-kwa-wiiyere.geojson;Île Kwa Wiiyèrè;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573356;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-lebris.geojson;Île Lebris;île;contour;Nouvelle-Calédonie;La Foa;Nouvelle-Calédonie;988;1.453;11.078;1;w22571556;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-longue.geojson;Île Longue;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573819;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-lorette.geojson;Île Lorette;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.046;1.316;1;w22573418;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-leliogat.geojson;Île Léliogat;île;contour;Nouvelle-Calédonie;Maré;Nouvelle-Calédonie;988;0.719;3.845;1;w238933010;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-mathieu.geojson;Île Mathieu;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;1.646;6.964;1;w22573044;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-montravel.geojson;Île Montravel;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.269;3.059;1;w22574075;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-moro.geojson;Île Moro;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.089;1.397;1;w22571605;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-mouac.geojson;Île Mouac;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;1.1;5.567;1;w22571465;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-muru.geojson;Île Muru;île;contour;Nouvelle-Calédonie;Thio;Nouvelle-Calédonie;988;0.449;5.97;1;w199761486;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-menore.geojson;Île Mënorë;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.231;2.685;1;r19628562;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nadaade.geojson;Île Nadaade;île;contour;Nouvelle-Calédonie;Ouégoa;Nouvelle-Calédonie;988;0.136;1.614;1;w22572507;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-ndie.geojson;Île Ndié;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573178;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-neba.geojson;Île Neba;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;3.613;13.73;1;w22571963;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nemou.geojson;Île Nemou;île;contour;Nouvelle-Calédonie;Thio;Nouvelle-Calédonie;988;1.169;6.511;1;w22572398;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nendiale-naajale.geojson;Île Nendialé (Naajalé);île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.22;2.346;1;w224673391;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nie.geojson;Île Nië;île;contour;Nouvelle-Calédonie;Maré;Nouvelle-Calédonie;988;1.803;8.64;1;w22572122;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nouma.geojson;Île Nouma;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.004;0.291;1;w327155691;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nu-neae.geojson;Île Nu Néaé;île;contour;Nouvelle-Calédonie;Yaté;Nouvelle-Calédonie;988;0.604;5.179;1;w85464593;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-nuu-powa.geojson;Île Nuu powa;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.105;1.63;1;r19628560;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-na-na.geojson;Île Nä Nä;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.193;2.187;1;r19628550;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-ne.geojson;Île Né;île;contour;Nouvelle-Calédonie;Yaté;Nouvelle-Calédonie;988;0.815;4.029;1;w85464542;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-ouanne.geojson;Île Ouanne;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.029;0.681;1;w1575890710;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-ouen.geojson;Île Ouen;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;37.129;44.924;1;r3225530;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-page.geojson;Île Page;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.643;4.295;1;w22573765;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-parseval.geojson;Île Parseval;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;3.065;14.726;1;w22572347;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-pionne.geojson;Île Pionne;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.155;1.877;1;w1575891983;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-plate-nevie.geojson;Île Plate (Névié);island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22804065;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-pott.geojson;Île Pott;île;contour;Nouvelle-Calédonie;Belep;Nouvelle-Calédonie;988;11.614;28.117;1;r10136669;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-poudioue.geojson;Île Poudioué;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;n888026571;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-rewiere.geojson;Île Réwiéré;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.036;0.909;1;w22573489;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tanle.geojson;Île Tanlé;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.677;4.733;1;w1575890707;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tiya.geojson;Île Tiya;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.451;2.945;1;w22571003;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-trelon.geojson;Île Trélon;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.022;0.664;1;w22573679;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tuany.geojson;Île Tuany;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.095;1.527;1;w22571578;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tupeti.geojson;Île Tupéti;île;contour;Nouvelle-Calédonie;Thio;Nouvelle-Calédonie;988;5.087;14.499;1;w119962260;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tyr.geojson;Île Tyr;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.007;0.37;1;w22572840;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-talo.geojson;Île Tâlô;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.841;4.364;1;w22571147;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-tenia.geojson;Île Ténia;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.223;2.646;1;w409412451;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-verte-merere.geojson;Île Verte (Mérere);île;contour;Nouvelle-Calédonie;Bourail;Nouvelle-Calédonie;988;0.098;1.461;1;w73332712;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-yande.geojson;Île Yande;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;13.026;21.23;1;w22570491;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-yenghebane.geojson;Île Yenghébane;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;1.404;7.275;1;w22574457;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-yoyoe.geojson;Île Yoyoé;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.031;0.768;1;w22571610;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-aux-canards.geojson;Île aux Canards;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.009;0.488;1;r2647548;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-aux-chevres.geojson;Île aux Chèvres;île;contour;Nouvelle-Calédonie;Dumbéa;Nouvelle-Calédonie;988;0.527;4.282;1;w22574430;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-beautemps-beaupre.geojson;Île de Beautemps-Beaupré;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;0.478;5.038;1;r3222347;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-gatope.geojson;Île de Gatope;île;contour;Nouvelle-Calédonie;Voh;Nouvelle-Calédonie;988;0.052;1.216;1;w22570769;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-pam.geojson;Île de Pam;île;contour;Nouvelle-Calédonie;Ouégoa;Nouvelle-Calédonie;988;4.582;16.733;1;w22572868;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-tie.geojson;Île de Tié;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.509;4.479;1;w22574069;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-temaye.geojson;Île de Témayé;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.065;1.179;1;w22571037;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-de-la-petite-fourmi.geojson;Île de la Petite Fourmi;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573162;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-des-pins.geojson;Île des Pins;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;141.133;89.648;1;r9442021;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/iles-daos-du-nord.geojson;Îles Daos du Nord;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;n2602983058;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/iles-daos-du-sud.geojson;Îles Daos du Sud;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;n2602983059;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/iles-loyaute.geojson;Îles Loyauté;archipelago;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r11782733;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/iles-testard.geojson;Îles Testard;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r6819276;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-artificiel-de-sainte-marie.geojson;Îlot Artificiel de Sainte-Marie;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.051;0.836;1;w22573800;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-bailly.geojson;Îlot Bailly;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r19628545;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-bayonnaise.geojson;Îlot Bayonnaise;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.195;1.761;1;w22574614;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-bhabwa-meli.geojson;Îlot Bhabwa Mèli;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.044;1.209;1;w22574315;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-boise.geojson;Îlot Boisé;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.014;0.633;1;w22574108;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-brosse.geojson;Îlot Brosse;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.657;3.7;1;r16858981;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-chevalier-neya.geojson;Îlot Chevalier (Néya);île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.006;0.311;1;w217196270;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-cocotier.geojson;Îlot Cocotier;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.111;1.672;1;w22574675;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-dauxere.geojson;Îlot Dauxere;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571096;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-devered.geojson;Îlot Devered;île;contour;Nouvelle-Calédonie;Kaala Gomen;Nouvelle-Calédonie;988;0.047;1.001;1;w22571870;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-faa-tiixa.geojson;Îlot Faa Tiixa;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.009;0.485;1;w224673390;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-gabriel.geojson;Îlot Gabriel;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.001;0.115;1;w190131080;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-goui.geojson;Îlot Goui;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.023;0.56;1;w22574594;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-goeland.geojson;Îlot Goëland;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r11643446;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-hiengabat-hiexavac.geojson;Îlot Hiengabat - Hiexavac;île;contour;Nouvelle-Calédonie;Hienghène;Nouvelle-Calédonie;988;0.173;1.78;1;w22573787;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-hienghene-hierhangen.geojson;Îlot Hienghène - Hierhangen;île;contour;Nouvelle-Calédonie;Hienghène;Nouvelle-Calédonie;988;0.218;1.908;1;w22573337;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-hugon.geojson;Îlot Hugon;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;7.443;20.06;1;w22573970;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-infernal.geojson;Îlot Infernal;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573979;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-julien-kwikwe.geojson;Îlot Julien (Kwikwê);islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w121166867;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-kouare.geojson;Îlot Kouaré;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.053;1.035;1;w22570576;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-keagi.geojson;Îlot Kéagi;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.004;0.258;1;w1575788733;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-koduo.geojson;Îlot Kôdùo;île;contour;Nouvelle-Calédonie;La Foa;Nouvelle-Calédonie;988;0.026;0.738;1;w22570301;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-kuumo.geojson;Îlot Kûûmo;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.336;3.56;1;w327155752;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-kuumo-2.geojson;Îlot Kûûmo;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.033;0.831;1;w122124350;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-laregnere.geojson;Îlot Larégnère;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22570104;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-lassale.geojson;Îlot Lassale;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r5852413;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-lassale-2.geojson;Îlot Lassale;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r5852418;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-lepredour.geojson;Îlot Leprédour;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;5.698;14.873;1;w72839244;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-m-ba.geojson;Îlot M'ba;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.326;2.4;1;w22574323;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-maaboughi-petit-tanle.geojson;Îlot Maaboughi (Petit Tanlé);île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.019;0.569;1;w1575890706;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-mato.geojson;Îlot Mato;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.043;0.926;1;w22573759;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-maitre.geojson;Îlot Maître;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.068;1.657;1;w22570152;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-montravel.geojson;Îlot Montravel;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r2647550;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-moro.geojson;Îlot Môrô;île;contour;Nouvelle-Calédonie;Ile des Pins;Nouvelle-Calédonie;988;0.095;1.685;1;w22572688;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-n-do.geojson;Îlot N'do;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.002;0.174;1;w22572530;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-nde.geojson;Îlot Ndé;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.157;1.777;1;w22571579;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-nileouti.geojson;Îlot Niléouti;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22574699;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-phwa-walu.geojson;Îlot Phwâ Walu;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22574147;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-porc-epic.geojson;Îlot Porc-Épic;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.049;0.89;1;w122473295;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-puen.geojson;Îlot Puen;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;2.989;8.655;1;w81612673;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-rat.geojson;Îlot Rat;île;contour;Nouvelle-Calédonie;Koumac;Nouvelle-Calédonie;988;0.109;1.603;1;w69172413;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-roche-nu-pome.geojson;Îlot Roche (Nü Pomé);île;contour;Nouvelle-Calédonie;Moindou;Nouvelle-Calédonie;988;0.003;0.222;1;w22573339;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-rousseau.geojson;Îlot Rousseau;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.019;0.583;1;w121166861;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-shark.geojson;Îlot Shark;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;n954217940;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-signal.geojson;Îlot Signal;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571387;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-tapoue.geojson;Îlot Tapoué;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.022;0.731;1;w121166863;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-tiguit-thighit.geojson;Îlot Tiguit - Thighit;île;contour;Nouvelle-Calédonie;Hienghène;Nouvelle-Calédonie;988;0.046;0.812;1;w22573281;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-tale.geojson;Îlot Tâlê;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571260;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-ubea-kure.geojson;Îlot Ubéa Kuré;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.005;0.357;1;w133238915;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-uo.geojson;Îlot Uo;île;contour;Nouvelle-Calédonie;Mont Dore;Nouvelle-Calédonie;988;0.039;0.856;1;w517088498;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-uere.geojson;Îlot Uéré;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22572486;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-de-tibarama.geojson;Îlot de Tibarama;île;contour;Nouvelle-Calédonie;Poindimié;Nouvelle-Calédonie;988;0.03;0.716;1;w22570850;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-du-ami.geojson;Îlot du Ami;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22572791;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-du-ana.geojson;Îlot du Ana;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22572802;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-les-deux-freres-nu-ne-ori.geojson;Îlot les deux frères (Nü Né Ori);île;contour;Nouvelle-Calédonie;Bourail;Nouvelle-Calédonie;988;0.001;0.126;1;r10230676;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilots-kundogi.geojson;Îlots Kundogi;île;contour;Nouvelle-Calédonie;Moindou;Nouvelle-Calédonie;988;0.005;0.27;1;w224776908;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilots-tioae.geojson;Îlots Tioaé;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;r2201349;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-amedee.geojson;Ïlot Amédée;île;contour;Nouvelle-Calédonie;Nouméa;Nouvelle-Calédonie;988;0.056;1.008;1;r19628552;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-sainte-marie.geojson;Ïlot Sainte Marie;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22571990;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-yava.geojson;île Yava;île;contour;Nouvelle-Calédonie;Poum;Nouvelle-Calédonie;988;0.48;2.84;1;w1000492247;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-gue.geojson;îlot Gué;île;contour;Nouvelle-Calédonie;Ouvéa;Nouvelle-Calédonie;988;0.182;2.212;1;w22573181;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ilot-m-d.geojson;îlot M-D;islet;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w1218205755;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ile-trio.geojson;ïle Trio;île;contour;Nouvelle-Calédonie;Boulouparis;Nouvelle-Calédonie;988;0.001;0.149;1;w1222118879;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+nouvelle-caledonie/ile-turpin.geojson;ïle Turpin;island;point;Nouvelle-Calédonie;;Nouvelle-Calédonie;988;;;0;w22573527;OpenStreetMap;ODbL 1.0
+nouvelle-caledonie/ilot-mbo.geojson;ïlot Mbo;île;contour;Nouvelle-Calédonie;Païta;Nouvelle-Calédonie;988;0.154;1.487;1;w22574948;DTSI-SGT — Limites administratives terrestres (Nouvelle-Calédonie);Licence Ouverte 2.0 (Etalab)
+polynesie/australes/banc-mac-donald.geojson;Banc Mac Donald;BANC;contour;Archipel des Australes;;Polynésie française;987;8.855;11.035;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/banc-neilson.geojson;Banc Neilson;BANC;contour;Archipel des Australes;;Polynésie française;987;59.117;30.053;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/banc-president-thiers.geojson;Banc Président Thiers;BANC;contour;Archipel des Australes;;Polynésie française;987;155.3;55.476;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/maria.geojson;Maria;ATOLL;contour;Archipel des Australes;Rurutu;Polynésie française;987;1.409;10.044;5;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/marotiri.geojson;Marotiri;ROCHER;contour;Archipel des Australes;Rapa;Polynésie française;987;0.082;3.723;10;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/raivavae.geojson;Raivavae;ILE_HAUTE;contour;Archipel des Australes;Raivavae;Polynésie française;987;17.726;78.329;74;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/rapa.geojson;Rapa;ILE_HAUTE;contour;Archipel des Australes;Rapa;Polynésie française;987;38.292;76.839;18;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/recif-arago.geojson;Recif Arago;HAUT-FOND;contour;Archipel des Australes;;Polynésie française;987;50.273;25.604;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/recif-de-la-minerve.geojson;Recif De La Minerve;HAUT-FOND;contour;Archipel des Australes;;Polynésie française;987;5.84;8.688;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/rimatara.geojson;Rimatara;ILE_HAUTE;contour;Archipel des Australes;Rimatara;Polynésie française;987;8.354;13.517;12;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/rurutu.geojson;Rurutu;ILE_HAUTE;contour;Archipel des Australes;Rurutu;Polynésie française;987;33.162;29.525;10;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/australes/tubuai.geojson;Tubuai;ILE_HAUTE;contour;Archipel des Australes;Tubuai;Polynésie française;987;45.557;36.335;9;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/banc-clark.geojson;Banc Clark;HAUT-FOND;contour;Archipel des Marquises;;Polynésie française;987;39.557;24.822;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/banc-lawson.geojson;Banc Lawson;BANC;contour;Archipel des Marquises;;Polynésie française;987;12.899;12.984;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/eiao.geojson;Eiao;ILE_HAUTE;contour;Archipel des Marquises;Nuku Hiva;Polynésie française;987;39.379;55.784;2;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/fatu-hiva.geojson;Fatu Hiva;ILE_HAUTE;contour;Archipel des Marquises;Fatu Hiva;Polynésie française;987;84.355;79.016;114;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/fatu-huku.geojson;Fatu Huku;ILE_HAUTE;contour;Archipel des Marquises;Hiva Oa;Polynésie française;987;0.649;5.11;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/hatu-iti.geojson;Hatu Iti;ILE_HAUTE;contour;Archipel des Marquises;Nuku Hiva;Polynésie française;987;0.26;3.233;3;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/hatutaa.geojson;Hatutaa;ILE_HAUTE;contour;Archipel des Marquises;Nuku Hiva;Polynésie française;987;6.462;21.513;5;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/hiva-oa.geojson;Hiva Oa;ILE_HAUTE;contour;Archipel des Marquises;Hiva Oa;Polynésie française;987;308.124;210.725;87;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/mohotani.geojson;Mohotani;ILE_HAUTE;contour;Archipel des Marquises;Hiva Oa;Polynésie française;987;13.005;26.134;2;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/motu-one.geojson;Motu One;BANC;contour;Archipel des Marquises;Nuku Hiva;Polynésie française;987;0.315;2.787;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/motukua.geojson;Motukua;HAUT-FOND;contour;Archipel des Marquises;;Polynésie française;987;2.434;5.669;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/nuku-hiva.geojson;Nuku Hiva;ILE_HAUTE;contour;Archipel des Marquises;Nuku Hiva;Polynésie française;987;339.126;225.635;58;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/rocher-thomasset.geojson;Rocher Thomasset;ROCHER;contour;Archipel des Marquises;Fatu Hiva;Polynésie française;987;0.14;1.4;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/tahuata.geojson;Tahuata;ILE_HAUTE;contour;Archipel des Marquises;Tahuata;Polynésie française;987;69.289;103.006;90;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/ua-huka.geojson;Ua Huka;ILE_HAUTE;contour;Archipel des Marquises;Ua Huka;Polynésie française;987;85.923;101.985;64;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/marquises/ua-pou.geojson;Ua Pou;ILE_HAUTE;contour;Archipel des Marquises;Ua Pou;Polynésie française;987;105.651;121.991;142;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/bora-bora.geojson;Bora Bora;ILE_HAUTE;contour;Archipel de la Société;Bora Bora;Polynésie française;987;29.909;144.211;98;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/huahine.geojson;Huahine;ILE_HAUTE;contour;Archipel de la Société;Huahine;Polynésie française;987;74.91;130.599;24;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/maiao.geojson;Maiao;ILE_HAUTE;contour;Archipel de la Société;Moorea-Maiao;Polynésie française;987;12.748;19.15;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/manuae.geojson;Manuae;ATOLL;contour;Archipel de la Société;Maupiti;Polynésie française;987;2.031;24.118;11;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/maupihaa.geojson;Maupihaa;ATOLL;contour;Archipel de la Société;Maupiti;Polynésie française;987;4.622;46.19;55;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/maupiti.geojson;Maupiti;ILE_HAUTE;contour;Archipel de la Société;Maupiti;Polynésie française;987;11.822;56.853;46;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/mehetia.geojson;Mehetia;ILE_HAUTE;contour;Archipel de la Société;Taiarapu-Est;Polynésie française;987;1.96;6.427;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/moorea.geojson;Moorea;ILE_HAUTE;contour;Archipel de la Société;Moorea-Maiao;Polynésie française;987;132.954;89.17;26;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/motu-one.geojson;Motu One;ATOLL;contour;Archipel de la Société;Maupiti;Polynésie française;987;2.856;20.811;7;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/raiatea.geojson;Raiatea;ILE_HAUTE;contour;Archipel de la Société;Tumaraa;Polynésie française;987;172.064;140.403;35;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/tahaa.geojson;Tahaa;ILE_HAUTE;contour;Archipel de la Société;Tahaa;Polynésie française;987;91.08;156.106;123;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/tahiti.geojson;Tahiti;ILE_HAUTE;contour;Archipel de la Société;Teva I Uta;Polynésie française;987;1044.368;254.755;25;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/tetiaroa.geojson;Tetiaroa;ATOLL;contour;Archipel de la Société;Arue;Polynésie française;987;5.04;35.925;13;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/societe/tupai.geojson;Tupai;ATOLL;contour;Archipel de la Société;Bora Bora;Polynésie française;987;10.852;47.312;9;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/ahe.geojson;Ahe;ATOLL;contour;Archipel des Tuamotu-Gambier;Manihi;Polynésie française;987;12.627;135.552;90;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/ahunui.geojson;Ahunui;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;3.277;37.659;20;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/akamaru.geojson;Akamaru;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;2.078;12.102;4;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/akiaki.geojson;Akiaki;ATOLL;contour;Archipel des Tuamotu-Gambier;Nukutavake;Polynésie française;987;1.137;4.416;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/amanu.geojson;Amanu;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;9.446;209.308;224;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/anaa.geojson;Anaa;ATOLL;contour;Archipel des Tuamotu-Gambier;Anaa;Polynésie française;987;32.217;220.277;133;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/angakauitai.geojson;Angakauitai;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;0.734;6.027;5;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/anuanuraro.geojson;Anuanuraro;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.127;18.622;5;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/anuanurunga.geojson;Anuanurunga;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;1.011;10.775;6;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/apataki.geojson;Apataki;ATOLL;contour;Archipel des Tuamotu-Gambier;Arutua;Polynésie française;987;20.191;198.547;138;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/aratika.geojson;Aratika;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;8.755;93.697;67;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/arutua.geojson;Arutua;ATOLL;contour;Archipel des Tuamotu-Gambier;Arutua;Polynésie française;987;13.229;163.053;137;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/aukena.geojson;Aukena;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;1.409;8.482;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/banc-portland.geojson;Banc Portland;BANC;contour;Archipel des Tuamotu-Gambier;;Polynésie française;987;7.405;9.884;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/faaite.geojson;Faaite;ATOLL;contour;Archipel des Tuamotu-Gambier;Anaa;Polynésie française;987;5.667;75.34;47;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/fakahina.geojson;Fakahina;ATOLL;contour;Archipel des Tuamotu-Gambier;Fangatau;Polynésie française;987;7.407;60.63;41;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/fakarava.geojson;Fakarava;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;20.564;221.79;205;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/fangatau.geojson;Fangatau;ATOLL;contour;Archipel des Tuamotu-Gambier;Fangatau;Polynésie française;987;6.629;60.463;40;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/fangataufa.geojson;Fangataufa;ATOLL;contour;Archipel des Tuamotu-Gambier;Tureia;Polynésie française;987;4.605;74.697;45;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/hao.geojson;Hao;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;33.475;601.81;318;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/haraiki.geojson;Haraiki;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;4.004;33.814;6;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/hereheretue.geojson;Hereheretue;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;3.911;29.316;15;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/hikueru.geojson;Hikueru;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;4.431;44.455;16;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/hiti.geojson;Hiti;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;1.702;23.519;13;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/kamaka.geojson;Kamaka;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;0.472;3.404;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/katiu.geojson;Katiu;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;7.237;88.043;61;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/kauehi.geojson;Kauehi;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;13.546;147.332;126;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/kaukura.geojson;Kaukura;ATOLL;contour;Archipel des Tuamotu-Gambier;Arutua;Polynésie française;987;11.244;104.724;69;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/makaroa.geojson;Makaroa;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;0.169;4.29;4;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/makatea.geojson;Makatea;ATOLL_SURELEVE;contour;Archipel des Tuamotu-Gambier;Rangiroa;Polynésie française;987;28.328;22.845;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/makemo.geojson;Makemo;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;19.266;232.586;105;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/mangareva.geojson;Mangareva;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;15.64;70.425;38;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/manihi.geojson;Manihi;ATOLL;contour;Archipel des Tuamotu-Gambier;Manihi;Polynésie française;987;13.515;153.028;124;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/manuhangi.geojson;Manuhangi;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.336;30.947;22;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/manui.geojson;Manui;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;0.071;1.456;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/maria-est.geojson;Maria Est;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;3.803;31.015;3;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/marokau.geojson;Marokau;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;9.547;153.132;133;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/marutea-nord.geojson;Marutea Nord;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;6.802;93.434;56;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/marutea-sud.geojson;Marutea Sud;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;11.045;144.944;82;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/mataiva.geojson;Mataiva;ATOLL;contour;Archipel des Tuamotu-Gambier;Rangiroa;Polynésie française;987;14.896;78.422;20;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/maturei-vavao.geojson;Maturei Vavao;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;3.004;45.307;36;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/morane.geojson;Morane;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;2.706;41.499;36;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/moruroa.geojson;Moruroa;ATOLL;contour;Archipel des Tuamotu-Gambier;Tureia;Polynésie française;987;10.362;106.68;67;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/motutunga.geojson;Motutunga;ATOLL;contour;Archipel des Tuamotu-Gambier;Anaa;Polynésie française;987;1.767;28.038;21;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/napuka.geojson;Napuka;ATOLL;contour;Archipel des Tuamotu-Gambier;Napuka;Polynésie française;987;7.235;61.15;33;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/nengonengo.geojson;Nengonengo;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.931;43.524;38;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/niau.geojson;Niau;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;21.329;51.548;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/nihiru.geojson;Nihiru;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;8.164;122.948;84;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/nukutavake.geojson;Nukutavake;ATOLL;contour;Archipel des Tuamotu-Gambier;Nukutavake;Polynésie française;987;3.838;11.486;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/nukutepipi.geojson;Nukutepipi;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;1.081;8.603;2;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/paraoa.geojson;Paraoa;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.286;29.636;11;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/pinaki.geojson;Pinaki;ATOLL;contour;Archipel des Tuamotu-Gambier;Nukutavake;Polynésie française;987;1.358;10.695;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/pukapuka.geojson;Pukapuka;ATOLL;contour;Archipel des Tuamotu-Gambier;Pukapuka;Polynésie française;987;6.241;54.339;31;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/pukarua.geojson;Pukarua;ATOLL;contour;Archipel des Tuamotu-Gambier;Reao;Polynésie française;987;6.569;59.301;73;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/rangiroa.geojson;Rangiroa;ATOLL;contour;Archipel des Tuamotu-Gambier;Rangiroa;Polynésie française;987;66.571;554.531;267;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/raraka.geojson;Raraka;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;9.617;190.049;349;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/raroia.geojson;Raroia;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;11.16;237.971;309;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/ravahere.geojson;Ravahere;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;4.67;77.762;59;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/reao.geojson;Reao;ATOLL;contour;Archipel des Tuamotu-Gambier;Reao;Polynésie française;987;10.954;155.511;220;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/reitoru.geojson;Reitoru;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;1.16;15.124;8;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/rekareka.geojson;Rekareka;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.23;16.71;5;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/taenga.geojson;Taenga;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;4.572;77.922;57;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tahanea.geojson;Tahanea;ATOLL;contour;Archipel des Tuamotu-Gambier;Anaa;Polynésie française;987;6.541;98.697;89;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/taiaro.geojson;Taiaro;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;3.409;29.691;6;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/takapoto.geojson;Takapoto;ATOLL;contour;Archipel des Tuamotu-Gambier;Takaroa;Polynésie française;987;13.786;108.345;36;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/takaroa.geojson;Takaroa;ATOLL;contour;Archipel des Tuamotu-Gambier;Takaroa;Polynésie française;987;15.897;143.472;73;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/takume.geojson;Takume;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;5.367;78.843;77;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/taravai.geojson;Taravai;ILE_HAUTE;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;5.025;20.665;9;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tatakoto.geojson;Tatakoto;ATOLL;contour;Archipel des Tuamotu-Gambier;Tatakoto;Polynésie française;987;7.337;67.888;82;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tauere.geojson;Tauere;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;2.529;20.884;7;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tekokota.geojson;Tekokota;ATOLL;contour;Archipel des Tuamotu-Gambier;Hao;Polynésie française;987;0.294;6.487;6;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tematangi.geojson;Tematangi;ATOLL;contour;Archipel des Tuamotu-Gambier;Tureia;Polynésie française;987;2.928;32.721;14;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/temoe.geojson;Temoe;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;3.27;57.345;44;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tenararo.geojson;Tenararo;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;2.711;17.396;2;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tenarunga.geojson;Tenarunga;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;4.01;26.766;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tepoto-nord.geojson;Tepoto Nord;ATOLL;contour;Archipel des Tuamotu-Gambier;Napuka;Polynésie française;987;1.84;5.942;2;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tepoto-sud.geojson;Tepoto Sud;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;1.01;11.708;9;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tikehau.geojson;Tikehau;ATOLL;contour;Archipel des Tuamotu-Gambier;Rangiroa;Polynésie française;987;19.251;246.589;254;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tikei.geojson;Tikei;ATOLL;contour;Archipel des Tuamotu-Gambier;Takaroa;Polynésie française;987;3.296;10.049;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/toau.geojson;Toau;ATOLL;contour;Archipel des Tuamotu-Gambier;Fakarava;Polynésie française;987;9.956;142.718;101;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tuanake.geojson;Tuanake;ATOLL;contour;Archipel des Tuamotu-Gambier;Makemo;Polynésie française;987;2.728;36.703;40;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/tureia.geojson;Tureia;ATOLL;contour;Archipel des Tuamotu-Gambier;Tureia;Polynésie française;987;6.938;67.523;28;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/vahanga.geojson;Vahanga;ATOLL;contour;Archipel des Tuamotu-Gambier;Gambier;Polynésie française;987;3.462;26.553;4;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/vahitahi.geojson;Vahitahi;ATOLL;contour;Archipel des Tuamotu-Gambier;Nukutavake;Polynésie française;987;2.932;24.193;17;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/vairaatea.geojson;Vairaatea;ATOLL;contour;Archipel des Tuamotu-Gambier;Nukutavake;Polynésie française;987;3.009;25.876;7;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+polynesie/tuamotu-gambier/vanavana.geojson;Vanavana;ATOLL;contour;Archipel des Tuamotu-Gambier;Tureia;Polynésie française;987;2.501;17.848;1;;Géographie administrative de la Polynésie française;Licence Ouverte 2.0 (Etalab)
+saint-barthelemy/fourmis.geojson;Fourmis;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w255316725;OpenStreetMap;ODbL 1.0
+saint-barthelemy/l-ane-rouge.geojson;L'Âne Rouge;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.001;0.146;1;r17882495;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/la-petite-islette.geojson;La Petite Islette;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.011;0.442;1;w426025125;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/la-tortue.geojson;La Tortue;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.08;1.364;1;w24617213;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/le-pain-de-sucre.geojson;Le Pain de Sucre;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w24617221;OpenStreetMap;ODbL 1.0
+saint-barthelemy/les-baleines-de-grand-fond.geojson;Les Baleines de Grand Fond;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w255316724;OpenStreetMap;ODbL 1.0
+saint-barthelemy/les-grenadins.geojson;Les Grenadins;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w24617214;OpenStreetMap;ODbL 1.0
+saint-barthelemy/les-gros-islets.geojson;Les Gros Islets;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;r17882794;OpenStreetMap;ODbL 1.0
+saint-barthelemy/les-petits-saints.geojson;Les Petits Saints;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w24617225;OpenStreetMap;ODbL 1.0
+saint-barthelemy/rocher-creole.geojson;Rocher Créole;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w151643402;OpenStreetMap;ODbL 1.0
+saint-barthelemy/roches-roubes-est.geojson;Roches Roubes Est;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w255316718;OpenStreetMap;ODbL 1.0
+saint-barthelemy/roches-roubes-sud.geojson;Roches Roubes Sud;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w255316719;OpenStreetMap;ODbL 1.0
+saint-barthelemy/saint-barthelemy.geojson;Saint-Barthélemy;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;18.978;43.788;1;r7552779;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/table-rock.geojson;Table Rock;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.01;0.476;1;w151643392;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-chevreau.geojson;Île Chevreau;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.415;3.191;1;w24617196;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-coco.geojson;Île Coco;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.037;1.128;1;w24617217;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-fourchue.geojson;Île Fourchue;island;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;r7580312;OpenStreetMap;ODbL 1.0
+saint-barthelemy/ile-fregate.geojson;Île Frégate;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.154;3.075;1;w24617204;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-pele.geojson;Île Pelé;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.033;0.971;1;w24617236;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-petit-jean.geojson;Île Petit Jean;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.021;0.621;1;w24617177;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-toc-vers.geojson;Île Toc Vers;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.038;1.223;1;r7112187;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ile-le-boulanger.geojson;Île le Boulanger;islet;point;Saint-Barthélemy;;Saint-Barthélemy;977;;;0;w24617233;OpenStreetMap;ODbL 1.0
+saint-barthelemy/ilet-au-vent.geojson;Îlet au Vent;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.016;0.571;1;w426025126;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-barthelemy/ilot-sud-de-l-ile-coco.geojson;Îlot Sud de l'Île Coco;île;contour;Saint-Barthélemy;Saint-Barthélemy;Saint-Barthélemy;977;0.007;0.399;1;w24617218;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/caye-verte.geojson;Caye Verte;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;0.054;1.34;1;r9559945;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/petite-clef.geojson;Petite Clef;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;0.011;0.451;1;w22902397;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/saint-martin-sint-maarten.geojson;Saint-Martin / Sint Maarten;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;52.057;58.869;1;r63064;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/ile-tintamarre.geojson;Île Tintamarre;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;1.158;7.217;1;r7577001;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/ilet-pinel.geojson;Îlet Pinel;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;0.153;2.073;1;r9565439;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-martin/ilet-aux-requins.geojson;Îlet aux Requins;île;contour;Saint-Martin;Saint-Martin;Saint-Martin;978;0.002;0.217;1;w157761981;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/bature.geojson;Bature;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1182062399;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/bature-2.geojson;Bature;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1182062400;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/bout-de-suroit.geojson;Bout de Suroit;île;contour;Saint-Pierre-et-Miquelon;Miquelon-Langlade;Saint-Pierre-et-Miquelon;975;0.001;0.107;1;w1182062402;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/bout-de-suroit-2.geojson;Bout de Suroit;île;contour;Saint-Pierre-et-Miquelon;Miquelon-Langlade;Saint-Pierre-et-Miquelon;975;0.002;0.154;1;w1182062401;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/bout-du-nordet.geojson;Bout du Nordet;île;contour;Saint-Pierre-et-Miquelon;Miquelon-Langlade;Saint-Pierre-et-Miquelon;975;0.003;0.244;1;w1182062398;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/cailloux-a-malvillain.geojson;Cailloux à Malvillain;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;r240157;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/grand-colombier.geojson;Grand Colombier;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.466;3.773;1;w21608763;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-aux-chevaux.geojson;Ile aux Chevaux;île;contour;Saint-Pierre-et-Miquelon;Miquelon-Langlade;Saint-Pierre-et-Miquelon;975;0.021;0.605;1;w21606891;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-aux-marins.geojson;Ile aux Marins;island;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w21607676;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/les-canailles.geojson;Les Canailles;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;r238716;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/miquelon.geojson;Miquelon;île;contour;Saint-Pierre-et-Miquelon;Miquelon-Langlade;Saint-Pierre-et-Miquelon;975;192.779;175.404;1;r3404441;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/petit-colombier.geojson;Petit Colombier;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.004;0.287;1;w21608556;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/petit-saint-pierre.geojson;Petit Saint-Pierre;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w40664846;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/pointe-blanche.geojson;Pointe Blanche;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.043;1.093;1;w21607674;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/roche-la-perle.geojson;Roche la Perle;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w371215798;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/rocher-hache.geojson;Rocher Haché;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1190114783;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/rocher-plat.geojson;Rocher Plat;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w134463247;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/rocher-rond.geojson;Rocher Rond;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1182062397;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907327;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-2.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907328;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-3.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907329;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-4.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907330;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-5.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907331;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-6.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907332;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-7.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907333;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-8.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907334;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-9.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907335;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-10.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907336;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-11.geojson;Saint-Pierre-et-Miquelon;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w1183907337;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/saint-pierre-et-miquelon-terres.geojson;Saint-Pierre-et-Miquelon (terres);archipelago;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;r233377;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/veaux-marins.geojson;Veaux Marins;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;n10977121925;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/le-caillou-a-patate.geojson;le Caillou à Patate;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.002;0.186;1;w21608147;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/le-diamant.geojson;le Diamant;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.002;0.2;1;w40524132;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-pelee.geojson;Île Pelée;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.009;0.472;1;w255161664;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-saint-pierre.geojson;Île Saint-Pierre;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;25.623;42.179;1;r3404442;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-au-massacre.geojson;Île au Massacre;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.003;0.282;1;w21609687;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-aux-chasseurs.geojson;Île aux Chasseurs;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.001;0.127;1;w832520612;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-aux-pigeons.geojson;Île aux Pigeons;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.035;0.88;1;w21609501;Etalab — Contours administratifs 2026;ODbL 1.0
+saint-pierre-et-miquelon/ile-aux-vainqueurs.geojson;Île aux Vainqueurs;islet;point;Saint-Pierre-et-Miquelon;;Saint-Pierre-et-Miquelon;975;;;0;w40454618;OpenStreetMap;ODbL 1.0
+saint-pierre-et-miquelon/ilot-noir.geojson;Îlot Noir;île;contour;Saint-Pierre-et-Miquelon;Saint-Pierre;Saint-Pierre-et-Miquelon;975;0.0;0.085;1;w40547138;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/amsterdam-saint-paul/ile-amsterdam.geojson;Île Amsterdam;île;contour;Amsterdam et Saint-Paul;;Terres australes et antarctiques françaises;984;52.17;28.579;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/amsterdam-saint-paul/ile-saint-paul.geojson;Île Saint-Paul;île;contour;Amsterdam et Saint-Paul;;Terres australes et antarctiques françaises;984;8.25;17.623;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/crozet/ile-aux-cochons.geojson;Île aux Cochons;île;contour;Archipel des Crozet;;Terres australes et antarctiques françaises;984;67.05;37.281;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/crozet/ile-de-l-est.geojson;Île de l'Est;île;contour;Archipel des Crozet;;Terres australes et antarctiques françaises;984;125.703;56.613;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/crozet/ile-de-la-possession.geojson;Île de la Possession;île;contour;Archipel des Crozet;;Terres australes et antarctiques françaises;984;149.065;78.426;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/iles-eparses/bassas-da-india.geojson;Bassas da India;île;contour;Îles Éparses;;Terres australes et antarctiques françaises;984;0.219;2.566;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/iles-eparses/ile-europa.geojson;Île Europa;île;contour;Îles Éparses;;Terres australes et antarctiques françaises;984;23.973;50.837;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/iles-eparses/ile-juan-de-nova.geojson;Île Juan de Nova;île;contour;Îles Éparses;;Terres australes et antarctiques françaises;984;5.057;12.672;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/iles-eparses/ile-de-tromelin.geojson;Île de Tromelin;île;contour;Îles Éparses;;Terres australes et antarctiques françaises;984;0.84;3.869;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/iles-eparses/iles-glorieuses.geojson;Îles Glorieuses;île;contour;Îles Éparses;;Terres australes et antarctiques françaises;984;4.603;7.974;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+terres-australes/kerguelen/grande-terre-kerguelen.geojson;Grande Terre (Kerguelen);île;contour;Archipel des Kerguelen;;Terres australes et antarctiques françaises;984;6677.885;2411.913;1;;Etalab — Contours administratifs 2026;ODbL 1.0
+wallis-et-futuna/nukuafo.geojson;Nukuafo;island;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;r11797062;OpenStreetMap;ODbL 1.0
+wallis-et-futuna/nukuatea.geojson;Nukuatea;island;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;n678300633;OpenStreetMap;ODbL 1.0
+wallis-et-futuna/nukutapu.geojson;Nukutapu;islet;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;w22384394;OpenStreetMap;ODbL 1.0
+wallis-et-futuna/ile-alofi.geojson;Île Alofi;île;contour;Wallis-et-Futuna;Alo;Wallis-et-Futuna;986;17.651;20.127;1;w22386374;Etalab — Contours administratifs 2026;ODbL 1.0
+wallis-et-futuna/ile-faioa.geojson;Île Faioa;island;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;w22383084;OpenStreetMap;ODbL 1.0
+wallis-et-futuna/ile-fenuafo-ou.geojson;Île Fenuafo'ou;islet;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;w22383442;OpenStreetMap;ODbL 1.0
+wallis-et-futuna/ile-futuna.geojson;Île Futuna;île;contour;Wallis-et-Futuna;Alo;Wallis-et-Futuna;986;46.159;39.088;1;r10988013;Etalab — Contours administratifs 2026;ODbL 1.0
+wallis-et-futuna/ile-uvea.geojson;Île Uvéa;île;contour;Wallis-et-Futuna;Uvea;Wallis-et-Futuna;986;75.398;56.686;1;w22382439;Etalab — Contours administratifs 2026;ODbL 1.0
+wallis-et-futuna/ilot-saint-christophe.geojson;Îlot Saint-Christophe;island;point;Wallis-et-Futuna;;Wallis-et-Futuna;986;;;0;n3084255228;OpenStreetMap;ODbL 1.0

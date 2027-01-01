@@ -1,0 +1,10 @@
+# outils de fabrication, hors dépôt
+.outils/
+
+# sources brutes, reproductibles
+data/
+*.zip
+*.gz
+
+__pycache__/
+*.pyc
